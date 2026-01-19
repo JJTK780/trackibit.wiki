@@ -7,7 +7,7 @@ Items may move or change as the project evolves.
 
 ## Phase 1 – Production Stability (High Priority)
 
-- [ ] Add backend proxy for CoinGecko API
+- [ ] Add backend proxy for CoinGecko API check Attribution guide- https://brand.coingecko.com/resources/attribution-guide
 - [ ] Use serverless functions for API access
 - [ ] Add caching (30–60 seconds) for coin market data
 - [ ] Update frontend to fetch from proxy instead of CoinGecko directly
