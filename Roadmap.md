@@ -14,6 +14,10 @@ Items may move or change as the project evolves.
 - [ ] Reduce React Query retry and refetch behavior
 - [ ] Switch Clerk to production keys
 - [ ] Verify deployment stability under repeated refreshes
+- [ ] Add backend proxy for News API
+- [ ] Update frontend news hook to fetch from backend instead of NewsAPI directly
+- [ ] Store News API key in server environment variables
+- [ ] Add basic caching (5–10 minutes) for news data
 
 ---
 
@@ -42,3 +46,6 @@ Items may move or change as the project evolves.
 - This roadmap is intentionally flexible.
 - Stability is prioritized over feature count.
 - Major architectural decisions should be documented here.
+- Frontend must not call third-party APIs directly in production.
+- CoinGecko and News API will follow the same backend proxy pattern.
+
