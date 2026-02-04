@@ -7,17 +7,17 @@ Items may move or change as the project evolves.
 
 ## Phase 1 – Production Stability (High Priority)
 
-- [ ] Add backend proxy for CoinGecko API check Attribution guide- https://brand.coingecko.com/resources/attribution-guide
-- [ ] Use serverless functions for API access
-- [ ] Add caching (30–60 seconds) for coin market data
-- [ ] Update frontend to fetch from proxy instead of CoinGecko directly
-- [ ] Reduce React Query retry and refetch behavior
+- [done] Add backend proxy for CoinGecko API check Attribution guide- https://brand.coingecko.com/resources/attribution-guide
+- [done] Use serverless functions for API access
+- [done] Add caching (30–60 seconds) for coin market data
+- [done] Update frontend to fetch from proxy instead of CoinGecko directly
+- [done] Reduce React Query retry and refetch behavior
 - [ ] Switch Clerk to production keys
-- [ ] Verify deployment stability under repeated refreshes
-- [ ] Add backend proxy for News API
-- [ ] Update frontend news hook to fetch from backend instead of NewsAPI directly
-- [ ] Store News API key in server environment variables
-- [ ] Add basic caching (5–10 minutes) for news data
+- [done] Verify deployment stability under repeated refreshes
+- [done] Add backend proxy for News API
+- [done] Update frontend news hook to fetch from backend instead of NewsAPI directly
+- [done] Store News API key in server environment variables
+- [done] Add basic caching (5–10 minutes) for news data
 
 ---
 
